@@ -17,10 +17,7 @@ header{
     justify-content: space-between;
 }
 
-header>a{
-    color: white;
-    text-decoration: none;
-}
+
 header>nav{
     display: flex;
     flex-flow: row wrap;
